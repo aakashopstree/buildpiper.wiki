@@ -24,24 +24,24 @@ Before we can onboard microservices to our application, we must select an enviro
 
 ![Screenshot 2024-12-01 154607](https://github.com/user-attachments/assets/287745f8-4829-4a1f-af18-f686501b1f90)
 
-   * **Name of Your Service should be `<your-team-name>-backend-db`**. eg: team1-backend-db
+*  **Select the type of environment you want to onboard and assign a name to your environment. Select the cluster you want to associate with the environment from the drop-down**
 
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/2-svc.png)
+![Screenshot 2024-12-01 154704](https://github.com/user-attachments/assets/075efe14-0264-47a7-a593-18e41a356a56)
 
-*  **Now Select `Environment` and `User Group Access` that you want to give to the service and click on Save & Continue.**
+*  **Select the namespace you wish to associate with the environment **
 
-   * **Environment: dev**
-   * **User Role Group: DEVOPS**
-
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/3-sc.png)
-
-* **Now you are at Service Home Page where you can choose all the steps you want to perform on this service.**
-
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/4-svc.png)
-
-**`Pretty Good Everyone, We have onboarded a Service under the application, now it's time to build and deploy it. Let's move to next part where we gonna configure both build and deploy details of the MicroService.`**
+![Screenshot 2024-12-01 154836](https://github.com/user-attachments/assets/75a18c25-c7f1-4577-9380-388c18ad5569)
 
 
+*  **Select the registry you wish to associate with the environment. Provide vault or sonar token if any, and click on 'Save Changes' **
+
+![Screenshot 2024-12-01 155041](https://github.com/user-attachments/assets/1f6b6e07-a4af-4558-a998-75fdbc8c7b96)
+
+
+**`Your environment is now onboarded to your application and ready to be associated with the services you shall onbaord subsequently`**
+
+
+![Screenshot 2024-12-01 155119](https://github.com/user-attachments/assets/bbe15076-2206-4f2c-a008-b8bcc7ce870f)
 
 
 
