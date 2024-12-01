@@ -28,17 +28,17 @@ Before we can onboard microservices to our application, we must select an enviro
 
 ![Screenshot 2024-12-01 154704](https://github.com/user-attachments/assets/075efe14-0264-47a7-a593-18e41a356a56)
 
-*  **Select the namespace you wish to associate with the environment **
+*  **Select the namespace you wish to associate with the environment**
 
 ![Screenshot 2024-12-01 154836](https://github.com/user-attachments/assets/75a18c25-c7f1-4577-9380-388c18ad5569)
 
 
-*  **Select the registry you wish to associate with the environment. Provide vault or sonar token if any, and click on 'Save Changes' **
+*  **Select the registry you wish to associate with the environment. Provide vault or sonar token if any, and click on 'Save Changes'**
 
 ![Screenshot 2024-12-01 155041](https://github.com/user-attachments/assets/1f6b6e07-a4af-4558-a998-75fdbc8c7b96)
 
 
-* ** Your environment is now onboarded to your application and ready to be associated with the services you shall onbaord subsequently **
+* **Your environment is now onboarded to your application and ready to be associated with the services you shall onbaord subsequently**
 
 
 ![Screenshot 2024-12-01 155119](https://github.com/user-attachments/assets/bbe15076-2206-4f2c-a008-b8bcc7ce870f)
