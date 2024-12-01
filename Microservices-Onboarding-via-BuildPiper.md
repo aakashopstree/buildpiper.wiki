@@ -8,26 +8,30 @@ After the environment has been onboarded we can begin onboarding Microservices t
 * Your Application
 * Environment
 
-### Environment Onboarding Steps 
+### Microservice Onboarding Steps 
 
-* **Login to BuildPiper and navigate to your application**
+* **Navigate to the 'Service Overview' section and click on 'Add Service'**
 
-![Screenshot 2024-12-01 154414](https://github.com/user-attachments/assets/0f7583a0-83ce-4377-b7e6-fba8219b4702)
-
-
-
-*  **Click on the Environment Overview Tab in the left had side pane**
+![Screenshot 2024-12-01 170141](https://github.com/user-attachments/assets/6b07a39d-92cf-4891-95e5-43848bd17866)
 
 
-![Screenshot 2024-12-01 154514](https://github.com/user-attachments/assets/9c41c44c-d6e7-48a9-a98b-7839d08db0e4)
 
-*  **Click on the 'Add Environment' button**
 
-![Screenshot 2024-12-01 154607](https://github.com/user-attachments/assets/287745f8-4829-4a1f-af18-f686501b1f90)
+*  **Provide a name for your service `eg: demo-service`. You can pick if you want to build the service once and then promote to other environments or you wish to build the service for each environment. Select and click on 'Save & Continue'**
 
-*  **Select the type of environment you want to onboard and assign a name to your environment. Select the cluster you want to associate with the environment from the drop-down**
 
-![Screenshot 2024-12-01 154704](https://github.com/user-attachments/assets/075efe14-0264-47a7-a593-18e41a356a56)
+![Screenshot 2024-12-01 170256](https://github.com/user-attachments/assets/f4549333-d2a9-4abd-b280-063b61cf16eb)
+
+
+*  **Select the environment from the drop-down**
+
+![Screenshot 2024-12-01 171222](https://github.com/user-attachments/assets/6f41ed11-6aaf-4607-b50e-caaa6f26d9e1)
+
+
+*  **Once you pick the environment, select the registries you wish to associate with the service. Notice the image name is populated automatically with `service-name/env-type/env-name`. You can alter this if required. Select the Job Template from the drop-down and click 'Save & Continue'**
+
+![Screenshot 2024-12-01 171317](https://github.com/user-attachments/assets/613cf0e0-a127-4481-bae0-25c455e9d29e)
+
 
 *  **Select the namespace you wish to associate with the environment**
 
