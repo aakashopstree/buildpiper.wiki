@@ -34,21 +34,9 @@ After the environment has been onboarded we can begin onboarding Microservices t
 ![Screenshot 2024-12-01 171317](https://github.com/user-attachments/assets/613cf0e0-a127-4481-bae0-25c455e9d29e)
 
 
-*  **Select the namespace you wish to associate with the environment**
+* **Your service has  now been  onboarded to your application. You can now configure build and deployment configuartions for your service**
 
-![Screenshot 2024-12-01 154836](https://github.com/user-attachments/assets/75a18c25-c7f1-4577-9380-388c18ad5569)
-
-
-*  **Select the registry you wish to associate with the environment. Provide vault or sonar token if any, and click on 'Save Changes'**
-
-![Screenshot 2024-12-01 155041](https://github.com/user-attachments/assets/1f6b6e07-a4af-4558-a998-75fdbc8c7b96)
-
-
-* **Your environment is now onboarded to your application and ready to be associated with the services you shall onbaord subsequently**
-
-
-![Screenshot 2024-12-01 155119](https://github.com/user-attachments/assets/bbe15076-2206-4f2c-a008-b8bcc7ce870f)
-
+![Screenshot 2024-12-01 171450](https://github.com/user-attachments/assets/b683dae3-9cd2-4d45-a00f-a1456934689c)
 
 
 
