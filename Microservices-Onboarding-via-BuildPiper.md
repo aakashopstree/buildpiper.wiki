@@ -19,8 +19,9 @@ After the environment has been onboarded we can begin onboarding Microservices t
 
 *  **Provide a name for your service `eg: demo-service`. You can pick if you want to build the service once and then promote to other environments or you wish to build the service for each environment. Select and click on 'Save & Continue'**
 
+![Screenshot 2024-12-01 171157](https://github.com/user-attachments/assets/b98c9ab2-38bf-4f4a-9f80-96d0542cbc03)
 
-![Screenshot 2024-12-01 170256](https://github.com/user-attachments/assets/f4549333-d2a9-4abd-b280-063b61cf16eb)
+
 
 
 *  **Select the environment from the drop-down**
