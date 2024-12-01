@@ -7,7 +7,7 @@ Before we can onboard microservices to our application, we must select an enviro
 
 * Your Application
 
-### Environment Onboarding Steps 👍 
+### Environment Onboarding Steps 
 
 * **Login to BuildPiper and navigate to your application**
 
