@@ -7,7 +7,7 @@ Before we can onboard microservices to our application, we must select an enviro
 
 * Your Application
 
-### Step 1
+### Environment Onboarding Steps 👍 
 
 * **Login to BuildPiper and navigate to your application**
 
@@ -20,6 +20,9 @@ Before we can onboard microservices to our application, we must select an enviro
 
 ![Screenshot 2024-12-01 154514](https://github.com/user-attachments/assets/9c41c44c-d6e7-48a9-a98b-7839d08db0e4)
 
+*  **Click on the 'Add Environment' button**
+
+![Screenshot 2024-12-01 154607](https://github.com/user-attachments/assets/287745f8-4829-4a1f-af18-f686501b1f90)
 
    * **Name of Your Service should be `<your-team-name>-backend-db`**. eg: team1-backend-db
 
